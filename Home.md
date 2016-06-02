@@ -1,4 +1,4 @@
-# This page is Todo List
+# Todo List
 
 * 2/June/2016:
 
