@@ -1,4 +1,5 @@
 # This page is Todo List
 
 * 2/June/2016:
-** Everyone should write two "test scripts," in each code.
+
+    - Everyone should write two "test scripts," in each code.
